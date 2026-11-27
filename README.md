@@ -2,7 +2,7 @@
 
 A machine-learning web app that suggests the three most suitable crops for a field. It uses a soil test (pH, nitrogen, phosphorus, potassium, zinc, sulphur and soil colour) and the local climate. It is built with Python, scikit-learn and Streamlit.
 
-**Live demo:** _coming soon on Streamlit Community Cloud_
+**Live demo:** https://crop-recommendation-khushi.streamlit.app/
 
 ## Features
 
